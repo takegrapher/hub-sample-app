@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.takegrapher.hubsampleapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -26,6 +27,12 @@
     "plugins": [
       "expo-router"
     ],
-    "scheme": "hubsampleapp"
+    "scheme": "hubsampleapp",
+    "owner": "takegraphers-team",
+    "extra": {
+      "eas": {
+        "projectId": "d7fb36d5-3eb5-49df-80c7-fe624b000154"
+      }
+    }
   }
 }
