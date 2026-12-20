@@ -1,3 +1,4 @@
+import { Link } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -20,6 +21,9 @@ export default function HomeScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>AI Hub Sample</Text>
       <Text style={styles.date}>{today ?? ''}</Text>
+      <Link href="/settings" style={styles.link}>
+        設定
+      </Link>
     </View>
   );
 }
@@ -39,5 +43,10 @@ const styles = StyleSheet.create({
     marginTop: 8,
     fontSize: 16,
     color: '#555',
+  },
+  link: {
+    marginTop: 24,
+    fontSize: 16,
+    color: '#1a73e8',
   },
 });
