@@ -11,6 +11,20 @@ Expo固有の開発ガイドは `AGENTS.md` を参照。
 - **`@digital-archi.com` のアカウントやデータを扱わない。**
 - **変更後は `npx expo export -p web` が通ることを確認する。**
 
+## 役割分担
+
+| 担当 | やること | やらないこと |
+|---|---|---|
+| Claude Code | 企画（仕様・設計）とコードの実装 | マージ |
+| Google Antigravity | 動作テストと改善点の発見 | コードの変更 |
+| 人 | 対応する Issue の選択、PR のマージ | — |
+
+- **企画（仕様・設計）とコードの実装は Claude Code が担当する。**
+- **動作テストと改善点の発見は Google Antigravity が担当し、コードは変更しない。**
+- **Antigravity の発見事項は GitHub Issue に `test-finding` ラベルを付けて登録する。**
+- **Claude Code は、人が選んだ Issue を元に修正し、PR の説明に Issue 番号を書く**（例：`Closes #12`）。
+- **マージは人が行う。**
+
 ## 構成
 
 - `src/app/` — Expo Router のルート（`_layout.tsx` がレイアウト、`index.tsx` がトップ画面）
